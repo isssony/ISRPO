@@ -179,6 +179,7 @@ namespace Hotel
             Console.WriteLine($"Плановая стоимость незавершённых броней: " +
                 $"{data.Bookings.Where(b => !b.Departure.HasValue).Sum(b => (b.End - b.Start).Days * b.Room.Price)} руб.");
             Console.WriteLine($"Всего бронирований: {data.Bookings.Count}");
+            Console.WriteLine($"Дата отчёта: {DateTime.Now:dd.MM.yyyy HH:mm}");
         }
 
         // Модуль составления графика сотрудников
