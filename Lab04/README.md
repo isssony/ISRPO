@@ -1,1 +1,1 @@
-﻿# Lab 04 - Git and GitHub
+﻿# Lab 04 - GitHub collaboration
