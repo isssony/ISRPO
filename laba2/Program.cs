@@ -88,6 +88,7 @@ namespace Hotel
         static bool ManageAccommodation(HotelData data)
         {
             Console.WriteLine("1. Забронировать место\n2. Заселить клиента\n3. Выселить клиента\n4. Список бронирований");
+            Console.WriteLine($"Всего бронирований: {data.Bookings.Count}");
             Console.Write("Выберите операцию: ");
             switch (Console.ReadLine())
             {
